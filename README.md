@@ -31,6 +31,10 @@ https://api.github.com/users/{username}/repos
 ### 1. **Authentication**
 
 * Used a GitHub personal access token (PAT) to authenticate requests.
+```bash
+  GITHUB_TOKEN = 'github_pat_xxxxxxxxxxxx_xxxxxxxxxxxxxxx'
+```
+  NOTE: Use your own PAT token
 * The token is passed via the `Authorization` header.
 
 ### 2. **Request Configuration**
